@@ -52,6 +52,6 @@ for lab, rows in PQ.items():
 tot = ALL_M[ALL_M.카테고리 == "종합"]
 ov = tot.groupby("모델").agg(**{"MAE 합계(원/월)": ("MAE(원/월)", "sum"), "MASE 평균": ("MASE", "mean"),
                               "WQL 평균": ("WQL", "mean"), "예상범위 적중률": ("예상범위 적중률", "mean")}).sort_values("MAE 합계(원/월)")
-ov.round(4).to_csv(OUT / "metrics_overall.csv", encoding="utf-8-sig")
+ov.round(6).to_csv(OUT / "metrics_overall.csv", encoding="utf-8-sig")
 print("\n", ov.round(3).to_string())
 print("\n저장:", OUT)
