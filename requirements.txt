@@ -1,0 +1,3 @@
+pandas>=2.2
+numpy
+openpyxl        # src/prep_team_monthly.py (원본 엑셀 읽기)

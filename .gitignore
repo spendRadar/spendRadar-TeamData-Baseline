@@ -1,0 +1,9 @@
+# 원본 엑셀 (개인 금융 정보) — 올리지 않음
+*.xlsx
+raw/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+tmp/
